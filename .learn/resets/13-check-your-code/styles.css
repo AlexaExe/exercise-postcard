@@ -1,0 +1,66 @@
+body {
+	background: black;
+	font-family:;
+		font: 16px;
+}
+
+.postcard {
+	background: white;
+	width: 400px;
+	height: 300px;
+	margin: auto;
+}
+
+.postcard-header {
+	display: flex;
+}
+
+.postcard-header img {
+	width: 50px;
+	height: 50px;
+}
+
+.postcard-header h1 {
+	width: 500px;
+	margin: auto;
+}
+.postcard-body {
+	display: flex;
+}
+
+.body-left p:first-child {
+	margin-top: none;
+}
+
+.body-left,
+.body-right {
+	padding: unset;
+}
+
+input {
+	border: none;
+	color: gray;
+	border-bottom: 1.5px solid rgb(160, 160, 160);
+	padding: 8px;
+}
+
+.postcard-footer {
+	text-align: center;
+}
+
+button {
+	background-color: rgb(179, 178, 178);
+	border-radius: 1px;
+	border-color: #aaa #000 #000 #aaa;
+	padding: 5px;
+}
+
+button:hover {
+	background-color: rgb(163, 162, 162);
+	border-color: #000 #aaa #aaa #000;
+}
+
+* {
+	border: 1px dashed red;
+	min-height: 10px;
+}
